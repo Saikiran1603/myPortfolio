@@ -1,0 +1,171 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+
+
+header{
+    background-color: rgba(0, 0, 0, 0.858);
+    color: white;
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    flex-wrap: wrap;
+   
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+header > h1{
+    padding-bottom: 5px;
+}
+
+nav > a{
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+   padding-right: 20px;
+    /* scale: 50px; */
+}
+
+nav > a:hover{
+    font-size: 18px;
+    color: yellow;
+   
+}
+
+#menus{
+     padding-bottom:10px ;
+}
+
+
+
+#img{
+     background-color: #068080;
+     height: 500px;
+     width: 100%;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    text-align: center;
+}
+
+.cv-btn{
+    text-align: center;
+    border: none;
+    background-color: yellow;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.cv-btn:hover{
+    box-shadow: 0px 0px 4px black;
+}
+
+#about{
+    text-align: center;
+    padding: 50px 0px;
+   line-height: 30px;
+}
+
+
+
+#skills >h3{
+    text-align: center;
+}
+
+.skill{
+    width: 270px;
+    height: 40px;
+    background-color: #edecec;
+    border-radius: 5px;
+    display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.skill:hover{
+    cursor: pointer;
+    box-shadow: 2px 2px 2px black;
+}
+
+#mySkills{
+    padding-top: 30px;
+    padding-bottom: 80px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 10px;
+   
+}
+
+
+#projects{
+padding-top: 20px;
+padding-bottom: 100px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.project{
+    width: 380px;
+    height: 60px;
+    background-color: #edecec;
+    border-radius: 5px;
+    display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-direction: column;
+}
+
+.project:hover{
+     cursor: pointer;
+    box-shadow: 2px 2px 2px black;
+}
+
+form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+    padding-bottom: 50px;
+    width: 100%;
+   height: 200px;
+}
+input{
+   width: 315px;
+   height: 25px;
+   padding-left: 5px;
+   /* margin-bottom: 5px; */
+   
+   
+}
+
+
+
+#s-btn{
+    width: 315px;
+    border: none;
+    padding: 7px 0px;
+    background-color: yellow;
+}
+
+#s-btn:hover{
+    cursor: pointer;
+    box-shadow: 0px 0px 2px black;
+}
+
+footer{
+    height: 300px;
+     background-color: rgba(0, 0, 0, 0.858);
+     padding-top: 5px;
+}
